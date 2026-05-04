@@ -51,6 +51,8 @@ prepare() {
   _set_meta_info "${srcdir}/code-${pkgver}.desktop.in" > "${srcdir}/code.desktop"
   _set_meta_info "${srcdir}/code-${pkgver}-url-handler.desktop.in" > "${srcdir}/code-url-handler.desktop"
   _set_meta_info "${srcdir}/code-${pkgver}-workspace.xml.in" > "${srcdir}/code-workspace.xml"
+
+  sed -i 's/{algorithm:"advanced"/{algorithm:"legacy"/' "${srcdir}/VSCode-linux-x64/resources/app/out/vs/workbench/workbench.desktop.main.js"
 }
 
 _pkg() {
