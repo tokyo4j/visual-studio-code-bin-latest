@@ -1,2 +1,6 @@
 *.in
 .xml
+/pkg
+/src
+/code_*.tar.gz
+/*.pkg.*
